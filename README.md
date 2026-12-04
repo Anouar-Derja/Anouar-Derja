@@ -1,282 +1,171 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:151515,100:F7B500&height=220&section=header&text=ANOUAR%20DERJA&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=BACKEND-FOCUSED%20SOFTWARE%20DEVELOPER&descSize=17&descAlignY=62&descAlign=50" width="100%" alt="Anouar Derja — Backend-Focused Software Developer"/>
-
-<br/>
-
-### `BUILD.` `SOLVE.` `SHIP.`
-
-**C# · .NET · ASP.NET Core · SQL Server**
-
-🇲🇦 Morocco &nbsp;•&nbsp; Backend Engineering &nbsp;•&nbsp; Software Development
-
-<br/>
-
-<a href="https://anouarderja.com">
-  <img src="https://img.shields.io/badge/PORTFOLIO-F7B500?style=for-the-badge&labelColor=050505" alt="Portfolio"/>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=anouar-derja">
+<img src="https://www.gitskins.com/api/section/hero?username=anouar-derja&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F136523483%3Fu%3Ded4dab406cb8aa01becec657df5805a498ef1b1e%26v%3D4" width="100%" alt="Anouar Derja animated hero"/>
 </a>
-&nbsp;
-<a href="https://www.linkedin.com/in/anouar-derja-26a1503a2/">
-  <img src="https://img.shields.io/badge/LINKEDIN-F7B500?style=for-the-badge&labelColor=050505&logo=linkedin&logoColor=black" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://github.com/Anouar-Derja">
-  <img src="https://img.shields.io/badge/GITHUB-F7B500?style=for-the-badge&labelColor=050505&logo=github&logoColor=black" alt="GitHub"/>
-</a>
+
+# ANOUAR DERJA
+
+### Backend-Focused Software Developer
+
+**BUILD. SOLVE. SHIP.**
+
+`C#` · `.NET` · `ASP.NET Core` · `SQL Server`
+
+🇲🇦 Morocco · Backend Engineering · Software Development
+
+[Portfolio](https://anouarderja.com) · [LinkedIn](https://www.linkedin.com/in/anouar-derja-26a1503a2/) · [GitHub](https://github.com/Anouar-Derja)
 
 </div>
 
 ---
 
-<div align="center">
+## 📌 About Me
 
-## ◈ ABOUT ME
+I'm a **Backend-Focused Software Developer** from Morocco, passionate about building reliable, maintainable, and secure software using **C# and .NET**.
 
-`BACKEND` · `ARCHITECTURE` · `SECURITY`
+My focus is on backend engineering, API development, database management, software architecture, and writing clean, testable code.
 
-</div>
+I enjoy turning complex requirements into structured software solutions and continuously improving my engineering skills through practical projects.
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-
-I'm a **Backend-Focused Software Developer** from Morocco, focused on building reliable, maintainable applications with **C# and .NET**.
-
-I enjoy designing APIs, organizing application logic, working with relational databases, and improving software through testing and thoughtful engineering.
-
-**What I focus on:**
-- Backend development with C# and ASP.NET Core
-- RESTful API design and integration
-- Authentication and authorization
-- SQL Server and data access
-- Maintainable architecture and clean code
-- Unit testing and debugging
-
-> **My goal: build software that is clear, secure, maintainable, and useful.**
-
-    </td>
-    <td width="42%" valign="top">
-
-```csharp
-public class AnouarDerja
-{
-    public string Role =>
-        "Backend Developer";
-
-    public string MainStack =>
-        "C# / .NET";
-
-    public string API =>
-        "ASP.NET Core";
-
-    public string Database =>
-        "SQL Server";
-
-    public string Mindset =>
-        "Build. Solve. Ship.";
-}
-```
-
-    </td>
-  </tr>
-</table>
+**My engineering principles:**
+- Clean and maintainable code.
+- Separation of concerns.
+- Secure authentication and authorization.
+- Reliable database design.
+- Unit testing and debugging.
+- Continuous learning and improvement.
 
 ---
 
-<div align="center">
+## 🚀 Top Projects
 
-## ⚡ TECHNOLOGY STACK
+<p align="center">
+<img src="https://www.gitskins.com/api/section/projects?username=anouar-derja&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F136523483%3Fu%3Ded4dab406cb8aa01becec657df5805a498ef1b1e%26v%3D4" width="100%" alt="Animated GitHub projects"/>
+</p>
 
-**BACKEND**
+### Featured repositories
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" alt="C sharp, .NET, Visual Studio"/>
+| Project | Description | Technologies |
+|---|---|---|
+| [CARVIA](https://github.com/Anouar-Derja/CARVIA) | Full-stack vehicle rental platform | React, ASP.NET Core, SQL Server |
+| [Bank Management System](https://github.com/Anouar-Derja/PrBank-Management-System) | Banking application with client management and transactions | C#, WinForms, SQL Server |
+| [DVLD Management](https://github.com/Anouar-Derja/PrDVLD_Project) | Driving license management system | C#, SQL Server |
+| [Clothes Store](https://github.com/Anouar-Derja/PrClothes_Project) | Clothes store project | JavaScript |
+| [Rock Paper Scissors](https://github.com/Anouar-Derja/Rock-Paper-Scissors-Game) | C# console game demonstrating conditional logic and game flow | C# |
+| [Developer Portfolio](https://github.com/Anouar-Derja/anouar-derja.github.io) | Personal developer portfolio | Web Development |
 
-**DATABASE & DATA ACCESS**
+---
 
-<img src="https://skillicons.dev/icons?i=mssql" alt="Microsoft SQL Server"/>
+## 🧰 Technology Stack
 
-**FRONTEND**
+<p align="center">
+<img src="https://www.gitskins.com/api/section/stack?username=anouar-derja&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F136523483%3Fu%3Ded4dab406cb8aa01becec657df5805a498ef1b1e%26v%3D4" width="100%" alt="Animated technology stack"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=react,js,html,css,vite" alt="React, JavaScript, HTML, CSS, Vite"/>
+### Backend
+`C#` · `.NET` · `ASP.NET Core` · `REST APIs`
 
-**TESTING & DEVELOPER TOOLS**
+### Database
+`SQL Server` · `T-SQL` · `Entity Framework Core` · `ADO.NET`
 
-<img src="https://skillicons.dev/icons?i=git,github,postman" alt="Git, GitHub, Postman"/>
+### Frontend
+`React` · `JavaScript` · `HTML5` · `CSS3`
 
-</div>
+### Engineering & Tools
+`OOP` · `SOLID` · `Clean Architecture` · `JWT` · `xUnit` · `Moq` · `Git` · `GitHub` · `Postman`
 
-### Technologies and practices
+---
 
-| Area | Technologies / concepts |
+## 📊 GitHub Statistics
+
+<details open>
+<summary><b>📈 GitHub Overview</b></summary>
+
+<br/>
+
+<p align="center">
+<img src="https://www.gitskins.com/api/section/stats?username=anouar-derja&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F136523483%3Fu%3Ded4dab406cb8aa01becec657df5805a498ef1b1e%26v%3D4" width="100%" alt="Animated GitHub statistics"/>
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Contribution Activity</b></summary>
+
+<br/>
+
+<p align="center">
+<img src="https://www.gitskins.com/api/section/heatmap?username=anouar-derja&theme=neon" width="100%" alt="Animated GitHub contribution heatmap"/>
+</p>
+
+</details>
+
+<details>
+<summary><b>📌 GitHub Numbers</b></summary>
+
+<br/>
+
+- Public repositories: **14**
+- Stars: **1**
+- Contributions in the last year: **130**
+- Longest contribution streak: **8 days**
+- Followers: **0**
+
+<sub>These figures reflect the generated profile data and may change as GitHub activity changes.</sub>
+
+</details>
+
+---
+
+## 🎯 Engineering Focus
+
+| Area | Focus |
 |---|---|
-| Languages | C#, JavaScript, SQL |
-| Backend | .NET, ASP.NET Core Web API, REST |
-| Data | SQL Server, Entity Framework Core where used, ADO.NET |
-| Security | JWT, authentication, authorization, refresh-token flows |
-| Architecture | Layered architecture, Clean Architecture concepts, SOLID, separation of concerns, dependency injection |
-| Testing | xUnit, Moq, unit testing, Arrange–Act–Assert |
-| Frontend | React, HTML, CSS, responsive UI |
-| Tools | Visual Studio, VS Code, Git, GitHub, Postman |
+| Backend Development | ASP.NET Core, REST APIs |
+| Architecture | Layered Architecture, SOLID, Clean Code |
+| Security | JWT, Authentication, Authorization |
+| Database | SQL Server, Database Design |
+| Testing | Unit Testing, xUnit, Moq |
+| Development | Debugging, Maintainability, Performance |
 
----
+## 📚 Continuous Learning
 
-## 🚀 FEATURED PROJECTS
+I'm continuously improving my knowledge of backend engineering and production-ready software development.
 
-### `01` — CARVIA
-
-<div align="center">
-
-### 🚗 CARVIA — Vehicle Rental Platform
-
-**FULL-STACK WEB APPLICATION**
-
-`React` · `ASP.NET Core` · `C#` · `SQL Server`
-
-</div>
-
-CARVIA is a full-stack vehicle rental platform built with a React frontend and an ASP.NET Core backend. The solution separates backend responsibilities into dedicated projects and connects the user interface to backend APIs.
-
-**Backend solution structure**
-
-```text
-CARVIA
-├── RentAcar.Domain
-├── RentACar.Application
-├── RentACar.Infrastructure
-└── RentACar.WebApi
-
-└── rentacar-frontend
-```
-
-**Key technical areas**
-- Layered backend organization inspired by Clean Architecture.
-- REST API communication between React and ASP.NET Core.
-- Authentication using JWT and refresh-token workflows.
-- Vehicle and rental-related application workflows.
-- SQL Server data persistence.
-
-<div align="center">
-
-<a href="https://github.com/Anouar-Derja/CARVIA">
-  <img src="https://img.shields.io/badge/EXPLORE%20CARVIA-F7B500?style=for-the-badge&labelColor=050505&logo=github&logoColor=white" alt="Explore CARVIA repository"/>
-</a>
-
-</div>
-
----
-
-### `02` — BANK MANAGEMENT SYSTEM
-
-<div align="center">
-
-### 🏦 Banking Management System
-
-**C# WINDOWS DESKTOP APPLICATION**
-
-`C#` · `Windows Forms` · `SQL Server` · `ADO.NET` · `xUnit` · `Moq`
-
-</div>
-
-A Windows Forms application for managing clients, users, and banking operations through a desktop interface.
-
-**Main modules**
-- Client management: add, update, search, view, and delete.
-- User management and permission-based access.
-- Deposit, withdrawal, and transfer operations.
-- Transaction history and dashboard summaries.
-- OTP verification and account-related workflows.
-- Unit tests for selected business logic using xUnit and Moq.
-
-**Engineering focus:** separation of presentation, business logic, and data access; interface-based design; validation; and testable business operations.
-
-<div align="center">
-
-<a href="https://github.com/Anouar-Derja/PrBank-Management-System">
-  <img src="https://img.shields.io/badge/EXPLORE%20BANK%20SYSTEM-F7B500?style=for-the-badge&labelColor=050505&logo=github&logoColor=white" alt="Explore Bank Management System repository"/>
-</a>
-
-</div>
-
----
-
-### `03` — DVLD MANAGEMENT SYSTEM
-
-**C# · SQL Server · Object-Oriented Programming**
-
-A desktop management project focused on driving-license administration and structured application workflows.
-
----
-
-### `04` — CLOTHES STORE
-
-**JavaScript · IndexedDB**
-
-A frontend e-commerce project exploring product presentation and browser-side data management.
-
----
-
-## 🧠 HOW I APPROACH SOFTWARE ENGINEERING
-
-<div align="center">
-
-| UNDERSTAND | DESIGN | IMPLEMENT | VERIFY |
-|:---:|:---:|:---:|:---:|
-| Requirements | Responsibilities | Maintainable code | Tests & debugging |
-| Business rules | API contracts | Clear abstractions | Edge cases |
-| Data flow | Data model | Secure workflows | Improvements |
-
-</div>
-
-I value engineering practices that make applications easier to understand, test, and evolve:
-
-- **Separation of concerns** — keep UI, application logic, and data access responsibilities distinct.
-- **SOLID principles** — design components with clear responsibilities and manageable dependencies.
-- **Dependency injection** — make dependencies explicit and replaceable.
-- **API contracts** — use clear request and response models.
-- **Testing** — verify important behavior and isolate units from external dependencies.
-- **Security** — validate input and apply authentication and authorization deliberately.
-
----
-
-## 📚 CURRENT LEARNING & NEXT STEPS
-
-I continuously work on improving my backend engineering skills and broadening my understanding of production software.
-
-Areas I'm developing further:
+Current areas of growth:
 
 - Advanced unit and integration testing.
-- Docker and containerized development.
-- CI/CD and automated build pipelines.
-- Application logging, monitoring, and diagnostics.
-- Production deployment and cloud fundamentals.
-- API performance and security practices.
+- Docker and containerization.
+- CI/CD and deployment.
+- Logging and monitoring.
+- Cloud technologies.
+- API security and performance.
 
 ---
 
-## 🌍 LET'S CONNECT
+## 👋 Let's Connect
 
-I'm interested in backend engineering, .NET development, software architecture, and collaborating on practical software projects.
+I'm interested in backend development, C#/.NET engineering, software architecture, and collaborating on meaningful software projects.
+
+<p align="center">
+<img src="https://www.gitskins.com/api/section/social?username=anouar-derja&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F136523483%3Fu%3Ded4dab406cb8aa01becec657df5805a498ef1b1e%26v%3D4" width="100%" alt="Animated social section"/>
+</p>
+
+<p align="center">
+
+<a href="https://anouarderja.com">PORTFOLIO</a> ·
+<a href="https://www.linkedin.com/in/anouar-derja-26a1503a2/">LINKEDIN</a> ·
+<a href="https://github.com/Anouar-Derja">GITHUB</a>
+
+</p>
 
 <div align="center">
-
-<a href="https://anouarderja.com">
-  <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-F7B500?style=for-the-badge&labelColor=050505" alt="Visit portfolio"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/anouar-derja-26a1503a2/">
-  <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-F7B500?style=for-the-badge&labelColor=050505&logo=linkedin&logoColor=black" alt="Connect on LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://github.com/Anouar-Derja">
-  <img src="https://img.shields.io/badge/VIEW%20GITHUB-F7B500?style=for-the-badge&labelColor=050505&logo=github&logoColor=black" alt="View GitHub"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7B500,55:151515,100:050505&height=130&section=footer" width="100%" alt=""/>
 
 **BUILD. SOLVE. SHIP.**
 
 *Building practical software, one system at a time.*
+
+<sub>Profile visuals powered by <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a>.</sub>
 
 </div>
