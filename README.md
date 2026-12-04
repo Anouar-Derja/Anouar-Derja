@@ -52,7 +52,7 @@ I enjoy turning complex requirements into structured software solutions and cont
 | [Bank Management System](https://github.com/Anouar-Derja/PrBank-Management-System) | Banking application with client management and transactions | C#, WinForms, SQL Server |
 | [DVLD Management](https://github.com/Anouar-Derja/PrDVLD_Project) | Driving license management system | C#, SQL Server |
 | [Clothes Store](https://github.com/Anouar-Derja/PrClothes_Project) | Clothes store project | JavaScript |
-| [CARVIA](https://github.com/Anouar-Derja/CARVIA) | Full-stack vehicle rental platform with secure authentication, vehicle management, and reservation workflows | React, C#, ASP.NET Core, SQL Server
+| [Rock-Paper-Scissors-Game](https://github.com/Anouar-Derja/Rock-Paper-Scissors-Game) | C# console game demonstrating conditional logic and game flow | C# |
 | [Developer Portfolio](https://github.com/Anouar-Derja/anouar-derja.github.io) | Personal developer portfolio | Web Development |
 
 ---
