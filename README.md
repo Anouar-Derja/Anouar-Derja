@@ -1,472 +1,170 @@
-<div align="center">
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:151515,100:F7B500&height=220&section=header&text=ANOUAR%20DERJA&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=BACKEND-FOCUSED%20SOFTWARE%20DEVELOPER&descSize=17&descAlignY=62&descAlign=50" width="100%" alt="Anouar Derja — Backend-Focused Software Developer"/>
+BUILD. SOLVE. SHIP.
+C# · .NET · ASP.NET Core · SQL Server
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:111111,100:F7B500&height=220&section=header&text=ANOUAR%20DERJA&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=BACKEND%20SOFTWARE%20DEVELOPER&descSize=18&descAlignY=62&descAlign=50" width="100%"/>
-
-<br/>
-
-# `BUILD.` `SOLVE.` `SHIP.`
-
-### C# · .NET · ASP.NET Core · SQL Server
-
-🇲🇦 Morocco  •  💻 Backend Engineering  •  🚀 Software Development
-
-<br/>
+🇲🇦 Morocco  •  Backend Engineering  •  Software Development
 
 <a href="https://anouarderja.com">
-<img src="https://img.shields.io/badge/PORTFOLIO-F7B500?style=for-the-badge&labelColor=050505"/>
+  <img src="https://img.shields.io/badge/PORTFOLIO-F7B500?style=for-the-badge&labelColor=050505" alt="Portfolio"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/anouar-derja-26a1503a2/">
-<img src="https://img.shields.io/badge/LINKEDIN-F7B500?style=for-the-badge&labelColor=050505&logo=linkedin&logoColor=black"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-F7B500?style=for-the-badge&labelColor=050505&logo=linkedin&logoColor=black" alt="LinkedIn"/>
 </a>
 &nbsp;
 <a href="https://github.com/Anouar-Derja">
-<img src="https://img.shields.io/badge/GITHUB-F7B500?style=for-the-badge&labelColor=050505&logo=github&logoColor=black"/>
-</a>
+  <img src="https://img.shields.io/badge/GITHUB-F7B500?style=for-the-badge&labelColor=050505&logo=github&logoColor=black" alt="GitHub"/>
+</a></div><div align="center">◈ ABOUT ME
+BACKEND · ARCHITECTURE · SECURITY
+</div><table>
+  <tr>
+    <td width="58%" valign="top">
+I'm a Backend-Focused Software Developer from Morocco, focused on building reliable, maintainable applications with C# and .NET.
 
-</div>
+I enjoy designing APIs, organizing application logic, working with relational databases, and improving software through testing and thoughtful engineering.
 
----
-
-<div align="center">
-
-# ◈ ABOUT ME
-
-### `BACKEND` · `ARCHITECTURE` · `SECURITY`
-
-</div>
-
-<table>
-<tr>
-<td width="55%">
-
-I'm a **Backend-Focused Software Developer** from Morocco, passionate about building reliable and maintainable software with **C# and .NET**.
-
-I focus on turning ideas into structured applications through:
-
-* 🧠 Strong problem solving
-* 🏗️ Clean backend architecture
-* 🔐 Secure APIs
-* 🗄️ Reliable data systems
-* ⚡ Performance & maintainability
-
-My goal is simple:
-
-> **Build software that is clean, secure and built to last.**
+What I focus on:
+- Backend development with C# and ASP.NET Core
+- RESTful API design and integration
+- Authentication and authorization
+- SQL Server and data access
+- Maintainable architecture and clean code
+- Unit testing and debugging
+My goal: build software that is clear, secure, maintainable, and useful.
 
 </td>
-
-<td width="45%">
-
-```csharp
+<td width="42%" valign="top">
 public class AnouarDerja
 {
     public string Role =>
         "Backend Developer";
 
-    public string Stack =>
+    public string MainStack =>
         "C# / .NET";
 
-    public string Architecture =>
-        "Clean Architecture";
+    public string API =>
+        "ASP.NET Core";
 
-    public string Focus =>
-        "APIs & Security";
+    public string Database =>
+        "SQL Server";
 
-    public string Goal =>
-        "Build Better Systems";
+    public string Mindset =>
+        "Build. Solve. Ship.";
 }
-```
-
 </td>
-</tr>
-</table>
 
----
+  </tr>
+</table><div align="center">⚡ TECHNOLOGY STACK
+BACKEND
+<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" alt="C sharp, .NET, Visual Studio"/>
+DATABASE & DATA ACCESS
+<img src="https://skillicons.dev/icons?i=mssql" alt="Microsoft SQL Server"/>
+FRONTEND
+<img src="https://skillicons.dev/icons?i=react,js,html,css,vite" alt="React, JavaScript, HTML, CSS, Vite"/>
+TESTING & DEVELOPER TOOLS
+<img src="https://skillicons.dev/icons?i=git,github,postman" alt="Git, GitHub, Postman"/></div>Technologies and practices
+Area	Technologies / concepts
+Languages	C#, JavaScript, SQL
+Backend	.NET, ASP.NET Core Web API, REST
+Data	SQL Server, Entity Framework Core where used, ADO.NET
+Security	JWT, authentication, authorization, refresh-token flows
+Architecture	Layered architecture, Clean Architecture concepts, SOLID, separation of concerns, dependency injection
+Testing	xUnit, Moq, unit testing, Arrange–Act–Assert
+Frontend	React, HTML, CSS, responsive UI
+Tools	Visual Studio, VS Code, Git, GitHub, Postman
 
-<div align="center">
 
-# ⚡ TECHNOLOGY UNIVERSE
+🚀 FEATURED PROJECTS
+01 — CARVIA
+<div align="center">🚗 CARVIA — Vehicle Rental Platform
+FULL-STACK WEB APPLICATION
 
-### `BACKEND`
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" />
-
-### `DATA`
-
-<img src="https://skillicons.dev/icons?i=sqlserver,postgres" />
-
-### `FRONTEND`
-
-<img src="https://skillicons.dev/icons?i=react,vite,js,html,css" />
-
-### `ENGINEERING`
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman" />
-
+React · ASP.NET Core · C# · SQL Server
 </div>
+CARVIA is a full-stack vehicle rental platform built with a React frontend and an ASP.NET Core backend. The solution separates backend responsibilities into dedicated projects and connects the user interface to backend APIs.
 
----
+Backend solution structure
+CARVIA
+├── RentAcar.Domain
+├── RentACar.Application
+├── RentACar.Infrastructure
+└── RentACar.WebApi
 
-# 🚗 `01` — CARVIA
+└── rentacar-frontend
+Key technical areas
+- Layered backend organization inspired by Clean Architecture.
+- REST API communication between React and ASP.NET Core.
+- Authentication using JWT and refresh-token workflows.
+- Vehicle and rental-related application workflows.
+- SQL Server data persistence.
+<div align="center"><a href="https://github.com/Anouar-Derja/CARVIA">
+  <img src="https://img.shields.io/badge/EXPLORE%20CARVIA-F7B500?style=for-the-badge&labelColor=050505&logo=github&logoColor=white" alt="Explore CARVIA repository"/>
+</a></div>02 — BANK MANAGEMENT SYSTEM
+<div align="center">🏦 Banking Management System
+C# WINDOWS DESKTOP APPLICATION
 
-<div align="center">
-
-## **CARVIA**
-
-### `FULL-STACK VEHICLE RENTAL PLATFORM`
-
-**React** × **ASP.NET Core** × **EF Core** × **SQL Server**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=F7B500&height=2&section=header" width="70%"/>
-
+C# · Windows Forms · SQL Server · ADO.NET · xUnit · Moq
 </div>
+A Windows Forms application for managing clients, users, and banking operations through a desktop interface.
 
-CARVIA is a full-stack vehicle rental platform designed around a structured backend architecture, secure authentication, reservation workflows and administrative management.
+Main modules
+- Client management: add, update, search, view, and delete.
+- User management and permission-based access.
+- Deposit, withdrawal, and transfer operations.
+- Transaction history and dashboard summaries.
+- OTP verification and account-related workflows.
+- Unit tests for selected business logic using xUnit and Moq.
+Engineering focus: separation of presentation, business logic, and data access; interface-based design; validation; and testable business operations.
+<div align="center"><a href="https://github.com/Anouar-Derja/PrBank-Management-System">
+  <img src="https://img.shields.io/badge/EXPLORE%20BANK%20SYSTEM-F7B500?style=for-the-badge&labelColor=050505&logo=github&logoColor=white" alt="Explore Bank Management System repository"/>
+</a></div>03 — DVLD MANAGEMENT SYSTEM
+C# · SQL Server · Object-Oriented Programming
 
-### 🔐 SECURITY LAYER
+A desktop management project focused on driving-license administration and structured application workflows.
+04 — CLOTHES STORE
+JavaScript · IndexedDB
 
-```text
-                    AUTHENTICATION
-                          │
-              ┌───────────┴───────────┐
-              │                       │
-        ACCESS TOKEN            REFRESH TOKEN
-              │                       │
-              └───────────┬───────────┘
-                          │
-                    AUTHORIZATION
-                          │
-                 ┌────────┴────────┐
-                 │                 │
-               ADMIN             CLIENT
-```
+A frontend e-commerce project exploring product presentation and browser-side data management.
+🧠 HOW I APPROACH SOFTWARE ENGINEERING
+<div align="center">UNDERSTAND	DESIGN	IMPLEMENT	VERIFY
+Requirements	Responsibilities	Maintainable code	Tests & debugging
+Business rules	API contracts	Clear abstractions	Edge cases
+Data flow	Data model	Secure workflows	Improvements
 
-**Implemented:**
 
-`JWT` · `Refresh Tokens` · `Password Hashing` · `RBAC` · `Protected APIs`
+</div>I value engineering practices that make applications easier to understand, test, and evolve:
+- Separation of concerns — keep UI, application logic, and data access responsibilities distinct.
+- SOLID principles — design components with clear responsibilities and manageable dependencies.
+- Dependency injection — make dependencies explicit and replaceable.
+- API contracts — use clear request and response models.
+- Testing — verify important behavior and isolate units from external dependencies.
+- Security — validate input and apply authentication and authorization deliberately.
+📚 CURRENT LEARNING & NEXT STEPS
+I continuously work on improving my backend engineering skills and broadening my understanding of production software.
 
----
-
-### 🚘 VEHICLE ENGINE
-
-```text
-SEARCH
-   ↓
-FILTER
-   ↓
-VEHICLE DETAILS
-   ↓
-AVAILABILITY
-   ↓
-RENTAL
-```
-
-**Vehicle system includes:**
-
-`Search` · `Availability` · `Vehicle Management` · `Dynamic Workflows`
-
----
-
-### 📅 RESERVATION ENGINE
-
-```text
-┌──────────┐
-│  PENDING │
-└────┬─────┘
-     ↓
-┌──────────┐
-│ APPROVED │
-└────┬─────┘
-     ↓
-┌──────────┐
-│  ACTIVE  │
-└────┬─────┘
-     ↓
-┌────────────┐
-│ COMPLETED  │
-└────────────┘
-
-       ↘ CANCELLED
-```
-
----
-
-### 🏗️ BACKEND ARCHITECTURE
-
-<div align="center">
-
-```text
-             ┌─────────────────┐
-             │      REACT      │
-             │    FRONTEND     │
-             └────────┬────────┘
-                      │
-                      ▼
-             ┌─────────────────┐
-             │   ASP.NET CORE  │
-             │     WEB API     │
-             └────────┬────────┘
-                      │
-          ┌───────────┼───────────┐
-          ▼           ▼           ▼
-      DOMAIN      APPLICATION  INFRASTRUCTURE
-          │           │           │
-          │           │         EF CORE
-          │           │           │
-          └───────────┴───────┬───┘
-                              ▼
-                       ┌─────────────┐
-                       │ SQL SERVER  │
-                       └─────────────┘
-```
-
-### `CLEAN` · `SECURE` · `MAINTAINABLE` · `SCALABLE`
-
-<br/>
-
-<a href="https://github.com/Anouar-Derja/CARVIA">
-
-<img src="https://img.shields.io/badge/VIEW%20CARVIA%20REPOSITORY-F7B500?style=for-the-badge&labelColor=050505"/>
-
+Areas I'm developing further:
+- Advanced unit and integration testing.
+- Docker and containerized development.
+- CI/CD and automated build pipelines.
+- Application logging, monitoring, and diagnostics.
+- Production deployment and cloud fundamentals.
+- API performance and security practices.
+🌍 LET'S CONNECT
+I'm interested in backend engineering, .NET development, software architecture, and collaborating on practical software projects.
+<div align="center"><a href="https://anouarderja.com">
+  <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-F7B500?style=for-the-badge&labelColor=050505" alt="Visit portfolio"/>
 </a>
-
-</div>
-
----
-
-# 🧩 `02` — OTHER PROJECTS
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏦 Bank Management
-
-**C# · OOP · SQL**
-
-Banking operations, client management and structured business logic.
-
-</td>
-
-<td width="50%">
-
-### 🪪 DVLD Management
-
-**C# · SQL · 3-Tier**
-
-Driving license management and administrative workflows.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🛍️ Clothes Store
-
-**JavaScript · IndexedDB**
-
-E-commerce frontend with client-side data management.
-
-</td>
-
-<td width="50%">
-
-### 🚀 More Coming
-
-**.NET · APIs · Cloud**
-
-Continuously building and experimenting with new systems.
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# 🧠 `03` — PROBLEM SOLVING
-
-## **400+**
-
-### PROGRAMMING PROBLEMS SOLVED
-
-`Algorithms` · `Data Structures` · `C++` · `C#`
-
-<br/>
-
-```text
-        ┌───────────┐
-        │ UNDERSTAND│
-        └─────┬─────┘
-              ↓
-        ┌───────────┐
-        │  ANALYZE  │
-        └─────┬─────┘
-              ↓
-        ┌───────────┐
-        │  DESIGN   │
-        └─────┬─────┘
-              ↓
-        ┌───────────┐
-        │ IMPLEMENT │
-        └─────┬─────┘
-              ↓
-        ┌───────────┐
-        │   TEST    │
-        └─────┬─────┘
-              ↓
-        ┌───────────┐
-        │  OPTIMIZE │
-        └───────────┘
-```
-
-</div>
-
----
-
-# 🎯 `04` — ENGINEERING FOCUS
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 🏗️ BACKEND
-
-`ASP.NET Core`
-
-`REST APIs`
-
-`Clean Architecture`
-
-`SOLID`
-
-</td>
-
-<td align="center" width="33%">
-
-### 🗄️ DATA
-
-`SQL Server`
-
-`EF Core`
-
-`Database Design`
-
-`T-SQL`
-
-</td>
-
-<td align="center" width="33%">
-
-### ☁️ ENGINEERING
-
-`Testing`
-
-`Docker`
-
-`Deployment`
-
-`Cloud`
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# 📊 `05` — GITHUB ACTIVITY
-
-<img src="https://github-readme-stats.vercel.app/api?username=Anouar-Derja&show_icons=true&theme=dark&hide_border=true&bg_color=050505&title_color=F7B500&icon_color=F7B500&text_color=FFFFFF" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anouar-Derja&layout=compact&theme=dark&hide_border=true&bg_color=050505&title_color=F7B500&text_color=FFFFFF" width="40%"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Anouar-Derja&theme=dark&hide_border=true&background=050505&ring=F7B500&fire=F7B500&currStreakLabel=F7B500" width="70%"/>
-
-</div>
-
----
-
-<div align="center">
-
-# 🚀 `06` — NEXT LEVEL
-
-```text
-             ┌────────────────────────┐
-             │       NEXT LEVEL       │
-             └───────────┬────────────┘
-                         │
-       ┌─────────────────┼─────────────────┐
-       │                 │                 │
-       ▼                 ▼                 ▼
-    TESTING           DOCKER           CLOUD
-       │                 │                 │
-      xUnit          Containers       Deployment
-       │                 │                 │
-       └─────────────────┼─────────────────┘
-                         │
-                         ▼
-                PROFESSIONAL
-              BACKEND ENGINEER
-```
-
-</div>
-
----
-
-# 🌍 `07` — WHAT I'M LOOKING FOR
-
-I'm focused on growing into a **professional Backend Software Developer** and contributing to real-world engineering teams.
-
-### Interested in
-
-`C#` · `.NET` · `ASP.NET Core` · `REST APIs` · `SQL` · `Architecture` · `Cloud` · `DevOps`
-
-### Looking to
-
-* Build meaningful backend systems
-* Work with experienced engineers
-* Improve architecture and engineering practices
-* Solve challenging technical problems
-* Grow through real-world development
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7B500,50:111111,100:050505&height=160&section=footer&animation=fadeIn"/>
-
-# ⚡ BUILD. SOLVE. SHIP.
-
-### **Anouar Derja**
-
-`Backend Software Developer`
-
-<br/>
-
-<a href="https://anouarderja.com">
-<img src="https://img.shields.io/badge/🌐_PORTFOLIO-F7B500?style=for-the-badge&labelColor=050505"/>
-</a>
-
+&nbsp;
 <a href="https://www.linkedin.com/in/anouar-derja-26a1503a2/">
-<img src="https://img.shields.io/badge/LINKEDIN-F7B500?style=for-the-badge&labelColor=050505&logo=linkedin&logoColor=black"/>
+  <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-F7B500?style=for-the-badge&labelColor=050505&logo=linkedin&logoColor=black" alt="Connect on LinkedIn"/>
 </a>
-
+&nbsp;
 <a href="https://github.com/Anouar-Derja">
-<img src="https://img.shields.io/badge/GITHUB-F7B500?style=for-the-badge&labelColor=050505&logo=github&logoColor=black"/>
+  <img src="https://img.shields.io/badge/VIEW%20GITHUB-F7B500?style=for-the-badge&labelColor=050505&logo=github&logoColor=black" alt="View GitHub"/>
 </a>
 
-<br/><br/>
 
-*Building ideas into reliable software, one system at a time.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7B500,55:151515,100:050505&height=130&section=footer" width="100%" alt=""/>BUILD. SOLVE. SHIP.
 
+Building practical software, one system at a time.
 </div>
-
